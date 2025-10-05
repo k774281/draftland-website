@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首頁</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/services.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script type="text/javascript" src="./js/header.js"></script>
+  
+</head>
+<body>
+  <header class="header">
+    <div class="header-innder">
+      <nav class="navbar">
+          <div class="brand">
+              <a href="#" class="logo"><img src="./image/logo.png" alt=""></a>
+          </div>
+  
+          <div class="nav-toggle">
+              <div class="hamburger">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+          </div>
+      </nav>
+      <div class="menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#" class="nav-link">首頁</a></li>
+            <li class="nav-item"><a href="#" class="nav-link ">所有酒單</a></li>
+            <li class="nav-item"><a href="#" class="nav-link ">門市資訊</a></li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown">活動與消息
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="#">近期活動</a></li>
+                  <li><a href="#">精彩回顧</a></li>
+              </ul>
+          </li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown active">聯繫我們
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="#">諮詢服務</a></li>
+                  <li><a href="#">加入我們</a></li>
+                  <li><a href="#">TESTING ROOM</a></li>
+              </ul>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link">品牌理念</a></li>
+        </ul>
+      </div>    
+    </div>
+  </header>
+
+  <!-- Hero -->  
+  <main class="wrapper hero">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">首頁</a></li>
+          <li class="breadcrumb-item">聯繫我們</li>
+          <li class="breadcrumb-item active" aria-current="page"><a href="services.html">諮詢服務</a></li>
+        </ol>
+      </nav>
+      <h1>諮詢服務</h1>
+      <div class="dividers">
+        <img src="/image/divider.png" alt=""><img src="/image/divider.png" alt=""><img src="/image/divider.png" alt="">        
+      </div>      
+    </div>
+  </main>
+  
+  <section class="wrapper services">
+    <div class="container">
+      <h1>Dinner, Event or Party?</h1>
+      <small>你有場地想提供精釀調酒體驗嗎？我們提供諮詢服務，幫助你實現理想藍圖。</small>
+      <div class="swiper cards">
+        <div class="swiper-wrapper">
+          <!-- card1 -->
+          <div class="swiper-slide">
+            <img src="/image/icon.png" alt="">
+            <div class="text">
+              <h2>表演、藝術空間</h2>
+              <p>置國家歌劇院中，品嘗藝文結合餐飲的知性享受</p>
+            </div>
+          </div>
+          <!-- card2 -->
+          <div class="swiper-slide">
+            <img src="/image/icon2.png" alt="">
+            <div class="text">
+              <h2>Fine Dining</h2>
+              <p>搭配上 Draft Land 調酒，最適合與朋友輕鬆用餐、聊天小酌。</p>              
+            </div>          
+          </div>
+          <!-- card3 -->
+          <div class="swiper-slide">
+            <img src="/image/banquet.png" alt="">
+            <div class="text">
+              <h2>宴會</h2>
+              <p>適合婚禮、聚會</p>
+            </div>              
+          </div>
+          <!-- card4 -->
+          <div class="swiper-slide">
+            <img src="/image/coffee.png" alt="">
+            <div class="text">
+              <h2>Coffee展演空間</h2>
+              <p>堅持均衡營養飲食的咖啡店，配上一杯Draft Cocktails 更是放鬆加倍</p>
+            </div>              
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Pagination -->
+    <div class="swiper-pagination"></div>
+  </section>
+
+  <!-- reservation -->
+  <section class="wrapper reservation">
+    <div class="container">
+      <h1>Message us</h1>
+      <form id="reservation-form" class="reservation-form">
+        <input type="text" placeholder="姓名" required />
+        <input type="tel" placeholder="電話" required />
+        <input type="mail" placeholder="Email" />
+        <textarea placeholder="您的需求"></textarea>
+        <div class="btn-body">
+        <a href="#" class="btn">送出預約</a>
+      </div>
+      </form>
+      <!-- <div id="success-modal" class="modal">
+        <div class="modal-content">
+          <p>預約已成功送出，我們將盡快與您聯繫！</p>
+          <button id="close-modal">關閉</button>
+        </div>
+      </div> -->
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="pic"><img src="/image/logo.png" alt="draft land"></div>    
+    <h1 class="slogan">To be free, to drink well.</h1>
+    <div class="divider">
+      <img src="/image/divider.png" alt=""><img src="/image/divider.png" alt=""><img src="/image/divider.png" alt="">
+    </div>
+    <div class="media-bg">
+      <div class="media">
+        <img src="/image/instagram.png" alt="instagram"><img src="/image/facebook.png" alt="facebook">
+      </div>
+    </div>
+    <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>
+    <p>開車不喝酒  安全有保障  未成年請勿飲酒</p>
+  </footer>
+
+
+<!-- swipers.js -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- Choices.js -->
+<script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+
+<script type="text/javascript" src="./js/slider.js"></script> 
+<script type="text/javascript" src="/js/detail.js"></script>
+<script type="text/javascript" src="./js/form.js"></script>
+
+
+</body>
+</html>

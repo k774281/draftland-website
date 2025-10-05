@@ -1,0 +1,68 @@
+<style>
+  .hero {
+    position: fixed;
+    inset: 0;
+    height: 100vh;
+    width: 100%;
+    background: url('https://picsum.photos/1440/900') center/cover no-repeat;
+    z-index: 10;
+    pointer-events: none; /* 如果需要互動，把這行刪掉 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+    text-shadow: 0 6px 20px rgba(0,0,0,0.5);
+    font-size: clamp(24px, 4vw, 48px);
+    padding: 0 1rem;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    pointer-events: auto;
+  }
+
+  .hero-spacer { height: 100vh; }
+  .main { position: relative; z-index: 20; background: #f6f6f6; min-height: 200vh; }
+</style>
+
+<div class="hero">
+  <div class="hero-content">
+    <h1>Hero 標題</h1>
+    <p>Hero 固定，不會跟著往上移。</p>
+  </div>
+</div>
+<div class="hero-spacer"></div>
+<main class="main">
+  <p>內容內容內容...</p>
+</main>
+
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  // 視差效果：直接針對 .hero 做 transform
+  gsap.to(".hero", {
+    backgroundPosition: "center -60px", // 模擬背景慢速位移
+    ease: "none",
+    scrollTrigger: {
+      trigger: ".main",
+      start: "top bottom",
+      end: "top top",
+      scrub: true
+    }
+  });
+
+  // Hero 文字淡出
+  gsap.to(".hero-content", {
+    opacity: 0,
+    ease: "none",
+    scrollTrigger: {
+      trigger: ".main",
+      start: "top 85%",
+      end: "top 30%",
+      scrub: true
+    }
+  });
+</script>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>門市資訊</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/store.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script type="text/javascript" src="./js/header.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-innder">
+      <nav class="navbar">
+          <div class="brand">
+              <a href="#" class="logo"><img src="./image/logo.png" alt=""></a>
+          </div>
+  
+          <div class="nav-toggle">
+              <div class="hamburger">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+          </div>
+      </nav>
+      <div class="menu">
+        <ul class="nav-list">
+            <li class="nav-item"><a href="#" class="nav-link ">所有酒單</a></li>
+            <li class="nav-item"><a href="#" class="nav-link ">門市資訊</a></li>
+            <li class="nav-item"><a href="#" class="nav-link active">首頁</a></li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown">活動與消息
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="#">近期活動</a></li>
+                  <li><a href="#">精彩回顧</a></li>
+              </ul>
+          </li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown">聯繫我們
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="#">諮詢服務</a></li>
+                  <li><a href="#">加入我們</a></li>
+                  <li><a href="#">TESTING ROOM</a></li>
+              </ul>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link ">品牌理念</a></li>
+        </ul>
+      </div>    
+    </div>
+  </header>  
+
+  <main class="wrapper hero">
+    <div class="container">
+      <!-- breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">首頁</a></li>
+          <li class="breadcrumb-item active" aria-current="page">門市資訊</li>
+        </ol>
+      </nav>   
+      <h1>門市資訊</h1>
+    </div>
+  </main>
+
+  <section class="store-info">
+    <div class="container">
+      <!-- card-1 -->
+      <div class="cards">
+        <div class="img-body">
+            <div class="pic">
+                <img src="./image/map01.png" alt="">
+                <a href="#">詳細地圖</a>
+            </div>
+        </div>
+        <div class="text">
+          <div class="info-inner">
+            <h2>忠孝店</h2>
+            <p>台北市大安區忠孝東路四段248巷2號1樓</p>
+            <p>1FL, No.2, Ln. 248, Sec. 4 Zhongxiao E. Rd, Da'an Dist. 1</p>
+            <p>Email : booking@domainname.com</p>
+            <p>BOOKING: 02-12345678</p>
+          </div>
+          <p>Mon-Sun 18:00-01:00</p>
+        </div>
+      </div>
+      <!-- card-2 -->
+      <div class="cards">
+        <div class="img-body">
+            <div class="pic">
+                <img src="./image/map02.png" alt="">
+                <a href="#">詳細地圖</a>
+            </div>
+        </div>
+        <div class="text">
+          <div class="info-inner">
+            <h2>信義店</h2>
+            <p>台北市信義區松高路19號1樓</p>
+            <p>1F. No.19, Songgao Rd, Xinyi Dist. 11006</p>
+            <p>Email : booking@domainname.com</p>
+            <p>BOOKING: 02-12345678</p>
+          </div>
+          <p>Mon-Sun 18:00-01:00</p>
+        </div>
+      </div>
+      <!-- card-3 -->
+      <div class="cards">
+        <div class="img-body">
+          <div class="pic">
+            <img src="./image/map03.png" alt="">
+            <a href="#">詳細地圖</a>
+          </div>  
+        </div>        
+        <div class="text">
+          <div class="info-inner">
+            <h2>中山店</h2>
+            <p>台北市信義區松高路19號1樓</p>
+            <p>1F. No.19, Songgao Rd, Xinyi Dist. 11006</p>
+            <p>Email : booking@domainname.com</p>
+            <p>BOOKING: 02-12345678</p>
+          </div>
+          <p>Mon-Sun 18:00-01:00</p>
+        </div>
+      </div>
+      <!-- card-4 -->
+      <div class="cards">
+        <div class="img-body">
+          <div class="pic">
+              <img src="./image/map04.png" alt="">
+              <a href="#">詳細地圖</a>
+          </div>
+        </div>
+        <div class="text">
+          <div class="info-inner">
+            <h2>台中店</h2>
+            <p>台中市西區英才路534號PARK2草悟廣場B1</p>
+            <p>B1, No. 534, Yingcai Rd., West Dist., Taichung City, Taiwan</p>
+            <p>Email : booking@domainname.com</p>
+            <p>BOOKING: 02-12345678</p>
+          </div>
+          <p class="open-time">Mon-Sun 18:00-01:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="btns-body">
+      <a href="">關於我們</a>
+      <a href="">聯繫我們</a>
+      <a href="">諮詢服務</a>
+    </div>
+    <div class="pic"><img src="/image/logo.png" alt="draft land"></div>    
+    <h1 class="slogan">To be free, to drink well.</h1>
+    <div class="media-bg">
+      <div class="media">
+        <img src="/image/instagram.png" alt="instagram"><img src="/image/facebook.png" alt="facebook">
+      </div>
+    </div>
+    <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>
+    <p>開車不喝酒  安全有保障  未成年請勿飲酒</p>
+  </footer>
+
+  <!-- swipers.js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script type="text/javascript" src="./js/slider.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>近期活動</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/news.css">
+  <script type="text/javascript" src="./js/header.js"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <header class="header">
+      <div class="header-innder">
+        <nav class="navbar">
+            <div class="brand">
+                <a href="#" class="logo"><img src="./image/logo.png" alt=""></a>
+            </div>
+    
+            <div class="nav-toggle">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+        <div class="menu">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="#" class="nav-link">首頁</a></li>
+              <li class="nav-item"><a href="#" class="nav-link ">所有酒單</a></li>
+              <li class="nav-item"><a href="#" class="nav-link ">門市資訊</a></li>
+            <li class="nav-item">
+                <a href="#" class="nav-link toggle-dropdown active">活動與消息
+                    <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                        <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <ul class="dropdown">
+                    <li><a href="#">近期活動</a></li>
+                    <li><a href="#">精彩回顧</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link toggle-dropdown">聯繫我們
+                    <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                        <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <ul class="dropdown">
+                    <li><a href="#">諮詢服務</a></li>
+                    <li><a href="#">加入我們</a></li>
+                    <li><a href="#">TESTING ROOM</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link ">品牌理念</a></li>
+          </ul>
+        </div>    
+      </div>
+    </header>
+
+    <main class="wrapper hero">
+      <div class="container">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">首頁</a></li>
+            <li class="breadcrumb-item active" aria-current="page">近期活動</li>
+          </ol>
+        </nav>
+        <div class="header-intro">
+          <h1>活動與消息</h1>
+          <p>一杯酒的距離，或許沒那麼遠。這裡發生的大小事，都是讓彼此更靠近的契機，一起乾杯、一起體驗。</p>
+        </div>
+      </div>
+    </main>
+
+    <div class="wrapper news-intro">
+      <div class="pic"><img src="/image/events.png" alt=""></div>
+      <div class="text">
+        <p>曾經舉杯歡笑的夜晚、那些意想不到的合作驚喜，或是一場場錯過可惜的限定體驗，我們把它們都留了下來。</p>
+        <a href="memory.html" class="btn">精彩回顧</a>
+      </div>
+    </div>
+
+    <section class="wrapper coming-news">
+      <div class="container">
+        <h1>精彩活動即將開始</h1>
+        <div class="swiper cards">
+          <div class="swiper-wrapper">
+            <!-- card1 -->
+            <div class="swiper-slide">
+              <div class="pic"><img src="/image/events02.png" alt=""></div>
+              <div class="text">
+                <p class="date">May 20,2025</p>
+                <h2>Challenge Accepted</h2>
+                <p>2025 正式步入下半年，有什麼是年初許下的願望、或是新挑戰想要嘗試，但猶豫遲疑的嗎？</p>
+                <div class="btns">
+                  <a href="#" class="btn">VIEW MORE</a>
+                  <div class="social">
+                    <img src="/image/instagram.png" alt="">
+                    <img src="/image/facebook.png" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- card2 -->
+            <div class="swiper-slide">
+              <div class="pic"><img src="/image/events03.png" alt=""></div>
+              <div class="text">
+                <p class="date">May 20,2025</p>
+                <h2>Challenge Accepted</h2>
+                <p>2025 正式步入下半年，有什麼是年初許下的願望、或是新挑戰想要嘗試，但猶豫遲疑的嗎？</p>
+                <div class="btns">
+                  <a href="#" class="btn">VIEW MORE</a>
+                  <div class="social">
+                    <img src="/image/instagram.png" alt="">
+                    <img src="/image/facebook.png" alt="">
+                  </div>
+                </div>
+                </div>              
+            </div>
+            <!-- card3 -->
+            <div class="swiper-slide">              
+              <video controls width="100%" poster="/image/video01.mp4">
+                <source src="/image/video01.mp4" type="video/mp4">
+              </video>
+              <div class="text">
+                <p class="date">May 20,2025</p>
+                <h2>Challenge Accepted</h2>
+                <p>2025 正式步入下半年，有什麼是年初許下的願望、或是新挑戰想要嘗試，但猶豫遲疑的嗎？</p>
+                <div class="btns">
+                  <a href="#" class="btn">VIEW MORE</a>
+                  <div class="social">
+                    <img src="/image/instagram.png" alt="">
+                    <img src="/image/facebook.png" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrapper news-intro">
+        <div class="pic"><img src="/image/events.jpg" alt=""></div>
+        <div class="text">
+          <p>夜晚不止於微醺，還藏著限定的邂逅。近期有些不定時出現的快閃調酒與合作活動，像城市裡的暗號，等你來解讀。</p>
+          <img src="/image/hot-news.png" alt="">
+        </div>  
+    </section>
+
+    <section class="wrapper hot-event">
+      <div class="container">
+        <h1>本月快閃活動</h1>
+        <div class="cards">
+          <div class="pic"><img src="/image/events04.png" alt=""></div>
+          <div class="text">
+            <p>活動日期｜2025.07.11 週五. 21:00 （當日正確開演時間以實際公告為主）</p>
+            <p>演出地點｜Draft Land Zhongshan / 台北市中山區中山北路二段16巷14號</p>
+            <p>吃吃喝喝｜購票入場即贈送 Draft Land 調酒任選一杯！</p>
+            <p>活動票價｜NT$666 / 張</p>
+            <div class="social">
+              <img src="/image/instagram.png" alt="">
+              <img src="/image/facebook.png" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="btns-body">
+        <a href="">關於我們</a>
+        <a href="">聯繫我們</a>
+        <a href="">諮詢服務</a>
+      </div>
+      <div class="pic"><img src="/image/logo.png" alt="draft land"></div>    
+      <h1 class="slogan">To be free, to drink well.</h1>
+      <div class="media-bg">
+        <div class="media">
+          <img src="/image/instagram.png" alt="instagram"><img src="/image/facebook.png" alt="facebook">
+        </div>
+      </div>
+      <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>
+      <p>開車不喝酒  安全有保障  未成年請勿飲酒</p>
+    </footer>
+
+  <!-- swipers.js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script type="text/javascript" src="./js/slider.js"></script>
+ 
+  <script type="text/javascript" src="/js/detail.js"></script>
+</body>
+</html>

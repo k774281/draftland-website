@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>詳細資訊</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/detail.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script type="text/javascript" src="./js/header.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-innder">
+      <nav class="navbar">
+          <div class="brand">
+              <a href="#" class="logo"><img src="./image/logo.png" alt=""></a>
+          </div>
+  
+          <div class="nav-toggle">
+              <div class="hamburger">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+          </div>
+      </nav>
+      <div class="menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#" class="nav-link">首頁</a></li>
+          <li class="nav-item"><a href="#" class="nav-link active">所有酒單</a></li>
+          <li class="nav-item"><a href="#" class="nav-link ">門市資訊</a></li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown">活動與消息
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="#">近期活動</a></li>
+                  <li><a href="#">精彩回顧</a></li>
+              </ul>
+          </li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown">聯繫我們
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="#">諮詢服務</a></li>
+                  <li><a href="#">加入我們</a></li>
+                  <li><a href="#">TESTING ROOM</a></li>
+              </ul>
+          </li>
+          <li class="nav-item"><a href="#" class="nav-link ">品牌理念</a></li>
+        </ul>
+      </div>    
+    </div>
+  </header>
+  
+  
+
+  <main class="wrapper hero">
+    <div class="container">
+      <!-- breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">首頁</a></li>
+          <li class="breadcrumb-item"><a href="product.html">系列酒款</a></li>
+          <li class="breadcrumb-item"><a href="product.html">酸甜系</a></li>
+          <li class="breadcrumb-item active" aria-current="page">詳細資訊</li>
+        </ol>
+      </nav>
+      <div class="text">
+        <h1>Margarita</h1>
+        <p>瑪格麗特酸甜恰好，酒感果香完美平衡。糖度適中，清爽不膩。還能變身無酒精特調，讓每一口都微醺有感、無酒也盡興！</p>
+      </div>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./image/cocktail-drink03.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="./image/Fruity & Sour8.png" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="./image/ingredients01.png" alt="">
+            </div>
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      
+    </div>
+  </main>
+
+    <!-- social media, detail -->
+  <section class="wrapper social">
+    <div class="container">
+      <div class="swiper social-carousel">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="title-body">
+                  <div class="name">
+                    <img src="/image/avatars1.png" alt="">
+                    <span>Alice</span>
+                  </div>
+                  <div class="star">
+                    <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
+                  </div>
+                </div>
+                <div class="comments">
+                  <p>The best cocktails I've ever had!The best cocktails I've ever had!The best cocktails I've ever had!The best cocktails I've ever had!The best cocktails I've ever had!The best cocktails I've ever had!The best cocktails I've ever had!</p>
+                </div>            
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="title-body">
+                  <div class="name">
+                    <img src="/image/avatars2.png" alt="">
+                    <span>Alice</span>
+                  </div>
+                  <div class="star">
+                    <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
+                  </div>
+                </div>
+                <div class="comments">
+                  <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus quisquam quod odit</p>
+                </div>            
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="title-body">
+                  <div class="name">
+                    <img src="/image/avatars3.png" alt="">
+                    <span>Alice</span>
+                  </div>
+                  <div class="star">
+                    <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
+                  </div>
+                </div>
+                <div class="comments">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde excepturi ducimus ias, alias tempora libero illo laudantium officiis. Assumenda, quis?</p>
+                </div>            
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="title-body">
+                  <div class="name">
+                    <img src="/image/avatars4.png" alt="">
+                    <span>Alice</span>
+                  </div>
+                  <div class="star">
+                    <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
+                  </div>
+                </div>
+                <div class="comments">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore animi obcaecati minima!</p>
+                </div>            
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="title-body">
+                  <div class="name">
+                    <img src="/image/avatars5.png" alt="">
+                    <span>Alice</span>
+                  </div>
+                  <div class="star">
+                    <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
+                  </div>
+                </div>
+                <div class="comments">
+                  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Atque facilis accusamus, tempore eaque autem.</p>
+                </div>            
+              </div>
+            </div>          
+          </div>
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+      <div class="detail">
+        <div class="text">
+          <h1>每一口，都有感</h1>
+          <p>以龍舌蘭為基底，結合橙酒的果香與萊姆的酸勁，堆疊出清爽俐落的三層風味。糖度適中，酸甜平衡，也可調製無酒精版本，保留精華原味，入口依然有感。</p>
+        </div>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="./image/Bombay Sapphire.png" alt="">
+              <p>Tequila</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="./image/ingredient-1.jpg" alt="">
+              <p>Triple Sec</p>
+            </div>
+            <div class="swiper-slide">
+              <img src="./image/ingredient-2.jpg" alt="">
+              <p>Fresh Lime</p>
+            </div>
+          </div>          
+          <!-- Pagination -->
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+        
+      <!-- information -->
+      <div class="information">
+        <h1>健康成分標示</h1>        
+        <div class="text">
+          <ul>
+            <li>酒精 6.5%</li>
+            <li>低糖，約 5~6g / 杯</li>
+            <li>熱量，約 110–120 kcal / 杯</li>
+            <li>素食可</li>
+            <li>可轉無酒精</li>
+          </ul>
+        </div>
+      </div>
+      <p></p>
+    </div>
+  </section>
+
+  <!-- alcohol-free combination -->
+   <section class="wrapper combination">
+    <div class="container">
+      <div class="combination-container">
+        <img src="/image/cocktail-drink07.png" alt="">
+        <div class="text">
+          <h1>無酒精風味組合</h1>
+          <p>無酒精時刻的調飲選擇。採用真實成分製作，注入振奮精神的瓜伊烏薩茶與平衡身心的適應原草本。微氣泡感、低熱量，糖分遠低於一般調酒。」</p>
+        </div>      
+      </div>
+    </div>
+   </section>
+
+   <section class="wrapper look-more">
+    <div class="container">
+      <h1>別急著走<br/>我們還有更多</h1>
+      <div class="swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="./image/cocktail-drink-sd-01.png" alt="">
+            <p>Tequila</p>
+          </div>
+          <div class="swiper-slide">
+            <img src="./image/cocktail-drink-sd-02.png" alt="">
+            <p>Tequila</p>
+          </div>
+          <div class="swiper-slide">
+            <img src="./image/cocktail-drink05.png" alt="">
+            <p>Tequila</p>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+   </section>
+
+  <footer>
+    <div class="btns-body">
+      <a href="">關於我們</a>
+      <a href="">聯繫我們</a>
+      <a href="">諮詢服務</a>
+    </div>
+    <div class="pic"><img src="/image/logo.png" alt="draft land"></div>    
+    <h1 class="slogan">To be free, to drink well.</h1>
+    <div class="media-bg">
+      <div class="media">
+        <img src="/image/instagram.png" alt="instagram"><img src="/image/facebook.png" alt="facebook">
+      </div>
+    </div>
+    <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>
+    <p>開車不喝酒  安全有保障  未成年請勿飲酒</p>
+  </footer>
+
+  <!-- swipers.js -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script type="text/javascript" src="./js/slider.js"></script>
+ 
+  <script type="text/javascript" src="/js/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testing Room</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/testroom.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script type="text/javascript" src="js/header.js"></script>
+  
+</head>
+<body>
+  <header class="header">
+    <div class="header-innder">
+      <nav class="navbar">
+          <div class="brand">
+              <a href="index.html" class="logo"><img src="image/logo.png" alt=""></a>
+          </div>
+  
+          <div class="nav-toggle">
+              <div class="hamburger">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+              </div>
+          </div>
+      </nav>
+      <div class="menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">首頁</a></li>
+            <li class="nav-item"><a href="series.html" class="nav-link">所有酒單</a></li>
+            <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
+          <li class="nav-item">
+              <a href="lastly-news.html" class="nav-link toggle-dropdown">活動與消息
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="lastly-news.html">近期活動</a></li>
+                  <li><a href="best-moments.html">精彩回顧</a></li>
+              </ul>
+          </li>
+          <li class="nav-item">
+              <a href="#" class="nav-link toggle-dropdown active">聯繫我們
+                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                  </svg>
+              </a>
+              <ul class="dropdown">
+                  <li><a href="services.html">諮詢服務</a></li>
+                  <li><a href="join.html">加入我們</a></li>
+                  <li><a href="testroom.html">TESTING ROOM</a></li>
+              </ul>
+          </li>
+          <li class="nav-item"><a href="about-us.html" class="nav-link">品牌理念</a></li>
+        </ul>
+      </div>    
+    </div>
+  </header>
+
+  <!-- hero -->
+  <main class="wrapper hero">
+    <div class="container">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">首頁</a></li>
+          <li class="breadcrumb-item">聯繫我們</li>
+          <li class="breadcrumb-item active" aria-current="page"><a href="services.html">Testing Room</a></li>
+        </ol>
+      </nav>
+      <h1>TESTING ROOM</h1>
+      <div class="dividers">
+        <img src="image/divider.png" alt=""><img src="image/divider.png" alt=""><img src="image/divider.png" alt="">        
+      </div>
+
+      <section class="wrapper intro">
+        <div class="container">
+          <div class="text">
+            <p>Testing Room 原為 Draft Land 產品研發基地，隱身於 Draft Land Taipei 二樓，負責研究、實驗與開發各類飲品項目的調和創新，是提供各地 Draft Cocktail 多元產品的啟蒙處 。</br>
+            於 2019 年初正式開放此座不被設限的實驗場域，以酒水、食物為媒介，反覆探索餐飲文化的核心價值。透過不停測試各種碰撞的可能性，創造每個階段不同的企劃，而每一位參與者都是與我們共同建構下一步的探索夥伴。不要問未來會發生什麼，我們一次專注於一個概念，於是所有可能都會在 Testing Room 發生。</p>
+          </div>
+          <div class="pic"><img src="image/banner10.jpg" alt=""></div>
+        </div>
+      </section>
+      
+      <!-- reservation -->
+      <section class="wrapper reservation">
+        <div class="container">
+          <h1>DIY線上預約</h1>
+          <p>預約DIY，請在底下表單留下資訊</p>
+          <div class="forms">
+            <form id="reservation-form" class="reservation-form">
+              <input type="text" placeholder="姓名" required />
+              <input type="tel" placeholder="電話" required />
+              <input type="text" placeholder="門市" />
+              <input type="text" placeholder="人數" />
+              <input type="text" placeholder="MM/DD/YYYY" />
+              <select id="reservation-time" name="reservation-time" required>
+                <option value="">請選擇時間</option>
+              </select>
+            </form>
+            <form class="reservation-form">
+              <h2>如果有任何問題，歡迎隨時跟我們聯絡!</h2>
+              <textarea placeholder="備註"></textarea>
+              <div class="btn-body">
+                <a href="#" class="btn">送出預約</a>
+              </div>
+            </form>
+          </div>
+          <!-- <div id="success-modal" class="modal">
+            <div class="modal-content">
+              <p>預約已成功送出，我們將盡快與您聯繫！</p>
+              <button id="close-modal">關閉</button>
+            </div>
+          </div> -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="btns-body">
+      <a href="about-us.html">關於我們</a>
+      <a href="join.html">聯繫我們</a>
+      <a href="services.html">諮詢服務</a>
+    </div>
+    <div class="pic"><img src="image/logo.png" alt="draft land"></div>    
+    <h1 class="slogan">To be free, to drink well.</h1>
+    <div class="media-bg">
+      <div class="media">
+        <img src="image/instagram.png" alt="instagram"><img src="image/facebook.png" alt="facebook">
+      </div>
+    </div>
+    <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>
+    <p>開車不喝酒  安全有保障  未成年請勿飲酒</p>
+  </footer>
+
+
+<!-- swipers.js -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- Choices.js -->
+<script src="https://cdn.jsdelivr.net/npm/choices.js/public/assets/scripts/choices.min.js"></script>
+
+<script type="text/javascript" src="js/slider.js"></script> 
+<script type="text/javascript" src="js/detail.js"></script>
+<script type="text/javascript" src="js/form.js"></script>
+
+
+</body>
+</html>
