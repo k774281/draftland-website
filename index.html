@@ -2,7 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <!-- favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch.png" />
+  <link rel="icon" type="image/png+xml" sizes="32x32" href="image/favicon.png" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
   <title>首頁</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,53 +25,83 @@
 </head>
 <body>
   <header class="header">
-    <div class="header-innder">
-      <nav class="navbar">
-          <div class="brand">
-              <a href="index.html" class="logo"><img src="image/logo.png" alt=""></a>
-          </div>
-  
-          <div class="nav-toggle">
-              <div class="hamburger">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-              </div>
-          </div>
-      </nav>
-      <div class="menu">
-        <ul class="nav-list">
-          <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
-            <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
-            <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
-          <li class="nav-item">
-              <a href="#" class="nav-link toggle-dropdown">活動與消息
-                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
-                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
-                  </svg>
-              </a>
-              <ul class="dropdown">
-                  <li><a href="lastly-news.html">近期活動</a></li>
-                  <li><a href="best-moments.html">精彩回顧</a></li>
-              </ul>
-          </li>
-          <li class="nav-item">
-              <a href="#" class="nav-link toggle-dropdown">聯繫我們
-                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
-                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
-                  </svg>
-              </a>
-              <ul class="dropdown">
-                  <li><a href="services.html">諮詢服務</a></li>
-                  <li><a href="join.html">加入我們</a></li>
-                  <li><a href="testroom.html">TESTING ROOM</a></li>
-              </ul>
-          </li>
-          <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
-        </ul>
-      </div>    
+    <nav class="navbar">
+      <div class="header-innder">
+        <div class="brand">
+            <a href="index.html" class="logo"><img src="image/logo.png" alt=""></a>
+        </div>
+        <div class="nav-menu">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
+              <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
+              <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
+            <li class="nav-item">
+                <a href="#" class="nav-link toggle-dropdown">活動與消息
+                    <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                        <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <ul class="dropdown">
+                    <li><a href="lastly-news.html">近期活動</a></li>
+                    <li><a href="best-moments.html">精彩回顧</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link toggle-dropdown">聯繫我們
+                    <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                        <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <ul class="dropdown">
+                    <li><a href="services.html">諮詢服務</a></li>
+                    <li><a href="join.html">加入我們</a></li>
+                    <li><a href="testroom.html">TESTING ROOM</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
+          </ul>
+        </div> 
+        <div class="nav-toggle">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+      </div>
     </div>
   </header>
+  <div class="menu">
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
+        <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
+        <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
+      <li class="nav-item">
+          <a href="#" class="nav-link toggle-dropdown">活動與消息
+              <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                  <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+              </svg>
+          </a>
+          <ul class="dropdown">
+              <li><a href="lastly-news.html">近期活動</a></li>
+              <li><a href="best-moments.html">精彩回顧</a></li>
+          </ul>
+      </li>
+      <li class="nav-item">
+          <a href="#" class="nav-link toggle-dropdown">聯繫我們
+              <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                  <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+              </svg>
+          </a>
+          <ul class="dropdown">
+              <li><a href="services.html">諮詢服務</a></li>
+              <li><a href="join.html">加入我們</a></li>
+              <li><a href="testroom.html">TESTING ROOM</a></li>
+          </ul>
+      </li>
+      <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
+    </ul>
+  </div>    
 
   <!-- Hero -->
   <main class="hero">
@@ -99,77 +133,81 @@
           <div class="fruits">
             <img src="image/ice.png" class="fruit" alt="fruits">
           </div>
-          
-        </div>
-        <div class="mobile-pagination">
-          <span class="dot active"></span>
-          <span class="dot"></span>
-          <span class="dot"></span>          
-          <span class="dot"></span>
         </div>
       
-        <!-- next ande prev -->
+      </div>
+      <!-- next ande prev -->
+      <div class="arrow">
         <a href="#" class="prev"><img src="image/prev.png" alt=""></a>
         <a href="#" class="next"><img src="image/next.png" alt=""></a>
       </div>
-
       <div class="txt-wrapper">
         <h1>Sip, Simple, Socialize.</h1>
         <p>友善場域、站吧氛圍，慢慢認識你的那杯酒。</p>
         <a href="series.html" class="btn">VIEW MORE</a>
       </div>
+      
     </div>
-  </main>
 
-  <div class="hero-spacer"></div>
+    
+  </main>
   <!-- 本月精選 -->
   <section class="wrapper monthFeature-wrapper">
+    <h1>本月精選</h1>
     <div class="container">
-      <h1>本月精選</h1>
       <div class="cards">
-        <div class="card-body">
-            <h2 class="tag"><img src="image/mojito.png" alt="">清爽口感</h2> 
-            <img src="image/cocktail sweet-02.png" alt="mojito">
-        </div>
-        <div class="card-text">
-          <h2>Mojito</h2>
-          <p class="desc">White Rum、薄荷、青檸汁、蘇打水</p>
+        <div class="card">
+          <div class="tag">
+            <img src="image/icon01.png" alt="">
+            <h2>清爽口感</h2>
+          </div>
           <div class="txt">
-            <p>清新薄荷與青檸酸甜平衡，<br/>清爽系雞尾酒</p>
-            <a href="#" class="btn">VIEW MORE</a>
+            <h2>Mojito</h2>
+            <p>White Rum、薄荷、青檸汁、蘇打水</p>
+            <div class="des">
+              <p>清新薄荷與青檸酸甜平衡</p>
+              <div class="btn-body">
+                <a href="#" class="btn">VIEW MORE</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="tag">
+            <img src="image/icon02.png" alt="">
+            <h2>苦甜濃郁</h2>
+          </div>
+          <div class="txt">
+            <h2>Espresso Martini</h2>
+            <p>伏特加、濃縮咖啡</p>
+            <div class="des">
+            <p>苦甜濃郁，帶有咖啡香氣與微醺感️</p>
+            <div class="btn-body">
+              <a href="#" class="btn">VIEW MORE</a>
+            </div>
+          </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="tag">
+            <img src="image/icon3.png" alt="">
+            <h2>無酒精成分</h2>
+          </div>
+          <div class="txt">
+            <h2>Virgin Mojito</h2>
+            <p>薄荷葉、青檸汁、糖漿、蘇打水</p>
+            <div class="des">
+            <p>保留Mojito的清新口感，完全無酒精。</p>
+            <div class="btn-body">
+              <a href="#" class="btn">VIEW MORE</a>
+            </div>
+          </div>
           </div>
         </div>
       </div>
-      <div class="cards">
-        <div class="card-body">
-          <h2 class="tag"><img src="/image/Espresso Martini.png" alt="">苦甜濃郁</h2>
-          <img src="/image/Espresso Martini-03.png" alt="Espresso Martini">
-        </div>
-        <div class="card-text">
-          <h2>Espresso Martini</h2>
-          <p class="desc">伏特加、濃縮咖啡</p>
-          <div class="txt">
-            <p>苦甜濃郁，帶有咖啡香氣與<br/>微醺感️</p>
-            <a href="#" class="btn">VIEW MORE</a>
-          </div>
-        </div>
-      </div>
-      <div class="cards">
-        <div class="card-body">
-          <h2 class="tag"><img src="/image/Virgin Mojito.png" alt="">無酒精成分</h2>
-          <img src="/image/Virgin Mojito-04.png" alt="Virgin Mojito">
-        </div>
-        <div class="card-text">
-          <h2>Virgin Mojito</h2>
-          <p class="desc">薄荷葉、青檸汁、糖漿、蘇打水</p>
-          <div class="txt">
-            <p>保留Mojito的清新口感，<br/>完全無酒精。</p>
-            <a href="#" class="btn">VIEW MORE</a>
-          </div>
-        </div>
-      </div>      
     </div>
   </section>
+
 
   <!-- recommend the month -->
   <section class="wrapper recommend">
@@ -180,7 +218,7 @@
     </div>
     <div class="recommend-cards">
       <div class="card-body">
-        <div class="pic"><img src="/image/vodka absolut.png" alt=""></div>
+        <div class="pic"><img src="image/vodka%20absolut.png" alt=""></div>
         <div class="txt">
           <p>品牌：Gin – Bombay Sapphire</p>
           <p>成分：杜松子、香菜籽、檸檬皮、甘草</p>
@@ -188,7 +226,7 @@
         </div>
       </div>
       <div class="card-body">
-        <div class="pic"><img src="/image/Bombay Sapphire.png" alt=""></div>
+        <div class="pic"><img src="image/Bombay%20Sapphire.png" alt=""></div>
         <div class="txt">
           <p>品牌：Rum – Bacardi</p>
           <p>成分：蔗糖蜜發酵、蒸餾</p>
@@ -196,18 +234,99 @@
         </div>
       </div>
       <div class="card-body">
-        <div class="pic"><img src="/image/Rum – Bacardi.png" alt=""></div>
+        <div class="pic"><img src="image/Rum%20–%20Bacardi.png" alt=""></div>
         <div class="txt">
           <p>品牌：Vodka – Absolut</p>
           <p>成分：冬小麥、水</p>
           <p>酒精濃度：40%</p>
         </div>
       </div>
-      <div class="btn-body">
-        <a href="#" class="btn">VIEW MORE</a>
-      </div>
+    </div>
+    <div class="btn-body">
+      <a href="#" class="btn">VIEW MORE</a>
     </div>
   </div>
+  </section>
+
+    <!-- social media -->
+  <section class="wrapper social">
+    <div class="container">
+      <h1>社群活動</h1>
+      <div class="swiper social-carousel">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide card">
+            <div class="title-body">
+              <div class="name">
+                <img src="image/avatars1.png" alt="">
+                <span>Alice</span>
+              </div>
+              <div class="star">
+                <img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt="">
+              </div>
+            </div>
+            <div class="comments">
+              <p>The best cocktails I've ever had!</p>
+            </div>            
+          </div>
+          <div class="swiper-slide card">
+            <div class="title-body">
+              <div class="name">
+                <img src="image/avatars2.png" alt="">
+                <span>Alice</span>
+              </div>
+              <div class="star">
+                <img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt="">
+              </div>
+            </div>
+            <div class="comments">
+              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus quisquam quod odit</p>
+            </div>            
+          </div>
+          <div class="swiper-slide card">
+            <div class="title-body">
+              <div class="name">
+                <img src="image/avatars3.png" alt="">
+                <span>Alice</span>
+              </div>
+              <div class="star">
+                <img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt="">
+              </div>
+            </div>
+            <div class="comments">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde excepturi ducimus ias, alias tempora libero illo laudantium officiis. Assumenda, quis?</p>
+            </div>            
+          </div>
+          <div class="swiper-slide card">
+            <div class="title-body">
+              <div class="name">
+                <img src="image/avatars4.png" alt="">
+                <span>Alice</span>
+              </div>
+              <div class="star">
+                <img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt="">
+              </div>
+            </div>
+            <div class="comments">
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore animi obcaecati minima!</p>
+            </div>            
+          </div>
+          <div class="swiper-slide card">
+            <div class="title-body">
+              <div class="name">
+                <img src="image/avatars5.png" alt="">
+                <span>Alice</span>
+              </div>
+              <div class="star">
+                <img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt=""><img src="image/star.png" alt="">
+              </div>
+            </div>
+            <div class="comments">
+              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Atque facilis accusamus, tempore eaque autem.</p>
+            </div>            
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- activities and messages -->
@@ -216,16 +335,16 @@
       <h1>活動與快閃</h1>
       <div class="cards">
         <div class="card">
-          <img src="/image/rainbow-shot.jpg" alt="">
+          <img src="image/rainbow-shot.jpg" alt="">
           <div class="card-txt">
             <h2>Rainbow SHOTS SET 六月限定推出！</h2>
             <div class="tags">
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>Draft Land Taichung 限定</span>
               </div>
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>Rainbow Shots Set</span>
               </div>
             </div>
@@ -233,16 +352,16 @@
           </div>
         </div>
         <div class="card">
-          <img src="/image/music party.png" alt="">
+          <img src="image/music party.png" alt="">
           <div class="card-txt">
             <h2>舉杯之間，讓藝術與音樂在每個感官流動。</h2>
             <div class="tags">
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>2025霓虹綠洲音樂祭</span>
               </div>
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>NeonOasisFest</span>
               </div>
             </div>
@@ -250,16 +369,16 @@
           </div>
         </div>
         <div class="card">
-          <img src="/image/img15.jpg" alt="">
+          <img src="image/img15.jpg" alt="">
           <div class="card-txt">
             <h2>Allow yourself to try something NEW!</h2>
             <div class="tags">
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>New Space</span>
               </div>
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>MordernDraft</span>
               </div>
             </div>
@@ -267,12 +386,12 @@
           </div>
         </div>
         <div class="card">
-          <img src="/image/party.jpg" alt="">
+          <img src="image/party.jpg" alt="">
           <div class="card-txt">
             <h2>Afterwork By Heineken 派對有限公司：到職派對</h2>
             <div class="tags">
               <div class="tag">
-                <img src="/image/tag.png" alt="">
+                <img src="image/tag.png" alt="">
                 <span>AfterworkByHeineken</span>
               </div>
             </div>
@@ -286,91 +405,20 @@
     </div>
   </section>
 
-  <!-- social media -->
-  <section class="wrapper social">
-    <div class="container">
-      <h1>社群活動</h1>
-      <div class="swiper social-carousel">
-        <div class="swiper-wrapper">
-          <div class="swiper-slide card">
-            <div class="title-body">
-              <div class="name">
-                <img src="/image/avatars1.png" alt="">
-                <span>Alice</span>
-              </div>
-              <div class="star">
-                <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
-              </div>
-            </div>
-            <div class="comments">
-              <p>The best cocktails I've ever had!</p>
-            </div>            
-          </div>
-          <div class="swiper-slide card">
-            <div class="title-body">
-              <div class="name">
-                <img src="/image/avatars2.png" alt="">
-                <span>Alice</span>
-              </div>
-              <div class="star">
-                <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
-              </div>
-            </div>
-            <div class="comments">
-              <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus quisquam quod odit</p>
-            </div>            
-          </div>
-          <div class="swiper-slide card">
-            <div class="title-body">
-              <div class="name">
-                <img src="/image/avatars3.png" alt="">
-                <span>Alice</span>
-              </div>
-              <div class="star">
-                <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
-              </div>
-            </div>
-            <div class="comments">
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Unde excepturi ducimus ias, alias tempora libero illo laudantium officiis. Assumenda, quis?</p>
-            </div>            
-          </div>
-          <div class="swiper-slide card">
-            <div class="title-body">
-              <div class="name">
-                <img src="/image/avatars4.png" alt="">
-                <span>Alice</span>
-              </div>
-              <div class="star">
-                <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
-              </div>
-            </div>
-            <div class="comments">
-              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore animi obcaecati minima!</p>
-            </div>            
-          </div>
-          <div class="swiper-slide card">
-            <div class="title-body">
-              <div class="name">
-                <img src="/image/avatars5.png" alt="">
-                <span>Alice</span>
-              </div>
-              <div class="star">
-                <img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt=""><img src="/image/star.png" alt="">
-              </div>
-            </div>
-            <div class="comments">
-              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Atque facilis accusamus, tempore eaque autem.</p>
-            </div>            
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+
 
   <!-- reservation -->
   <section class="wrapper reservation">
+    <h1>線上預約</h1>
     <div class="container">
-      <h1>線上預約</h1>
+      <div class="txt">
+        <div class="title">
+          <h1>不錯過任何<span>活動</span></h1>
+          <h1>馬上填寫<span>預約</span></h1>
+          <h1>立即來店<span>體驗</span></h1>
+        </div>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia laudantium ducimus ratione reprehenderit corrupti suscipit saepe minima dolore voluptate fugit hic et, sunt commodi optio omnis cum dolorem, officia odit!</p>
+      </div>
       <form id="reservation-form" class="reservation-form">
         <input type="text" placeholder="姓名" required />
         <input type="tel" placeholder="電話" required />
@@ -382,8 +430,8 @@
         </select>
         <textarea placeholder="備註"></textarea>
         <div class="btn-body">
-        <a href="#" class="btn">送出預約</a>
-      </div>
+          <a href="#" class="btn">送出預約</a>
+        </div>
       </form>
       <!-- <div id="success-modal" class="modal">
         <div class="modal-content">
@@ -403,14 +451,14 @@
       </div>
       <div class="informations">
         <div class="store">
-          <img src="/image/diamond.png" alt="">
+          <img src="image/divider.png" alt="">
           <h2>忠孝店</h2>
           <p class="address">台北市大安區忠孝東路四段248巷2號1樓1FL, No.2, Ln. 248, Sec. 4 Zhongxiao E. Rd, Da'an Dist. 106</p>
           <p class="open-time">Mon-Sun 18:00-01:00</p>
           <p class="number">02-12345678</p>
         </div>
         <div class="store">
-          <img src="/image/diamond.png" alt="">
+          <img src="image/divider.png" alt="">
           <h2>信義店</h2>
           <p class="address">台北市信義區松高路19號1樓
             1F. No.19, Songgao Rd, Xinyi Dist. 110</p>
@@ -419,7 +467,7 @@
           <p class="number">02-87654321</p>
         </div>
         <div class="store">
-          <img src="/image/diamond.png" alt="">
+          <img src="image/divider.png" alt="">
           <h2>台中店</h2>
           <p class="address">台中市西區英才路534號PARK2草悟廣場B1B1, No. 534, Yingcai Rd., West Dist., Taichung City, Taiwan</p>
           <p class="open-time">Mon-Fri 18:00-01:00<br/>
@@ -442,8 +490,8 @@
           <small>影片觀賞</small>
         </div>
         <div class="play">
-          <video controls width="100%" poster="/image/218780_tiny.mp4">
-            <source src="/image/218780_tiny.mp4" type="video/mp4">
+          <video controls width="100%" poster="image/218780_tiny.mp4">
+            <source src="image/218780_tiny.mp4" type="video/mp4">
           </video>
         </div>
         <p>【生活玩家】Draft Land主理人Angus鄒斯傑：「喝雞尾酒可以不必正襟危坐。」</p>
@@ -455,14 +503,14 @@
   </section>
 
   <footer>
-    <div class="pic"><img src="/image/logo.png" alt="draft land"></div>    
+    <div class="pic"><img src="image/logo.png" alt="draft land"></div>    
     <h1 class="slogan">To be free, to drink well.</h1>
     <div class="divider">
-      <img src="/image/diamond.png" alt=""><img src="/image/diamond.png" alt=""><img src="/image/diamond.png" alt="">
+      <img src="image/divider.png" alt=""><img src="image/divider.png" alt=""><img src="image/divider.png" alt="">
     </div>
     <div class="media-bg">
       <div class="media">
-        <img src="/image/instagram.png" alt="instagram"><img src="/image/facebook.png" alt="facebook">
+        <img src="image/instagram.png" alt="instagram"><img src="image/facebook.png" alt="facebook">
       </div>
     </div>
     <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>

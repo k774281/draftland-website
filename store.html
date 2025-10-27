@@ -3,68 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch.png" />
+  <link rel="icon" type="image/png+xml" sizes="32x32" href="image/favicon.png" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+
   <title>門市資訊</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Noto+Sans+TC:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
-  <link rel="stylesheet" href="/css/base.css">
-  <link rel="stylesheet" href="/css/store.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/store.css">
   <script src="https://unpkg.com/feather-icons"></script>
   <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script type="text/javascript" src="./js/header.js"></script>
+  <script type="text/javascript" src="js/header.js"></script>
 </head>
 <body>
   <header class="header">
-    <div class="header-innder">
-      <nav class="navbar">
-          <div class="brand">
-              <a href="#" class="logo"><img src="./image/logo.png" alt=""></a>
-          </div>
-  
-          <div class="nav-toggle">
-              <div class="hamburger">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-              </div>
-          </div>
-      </nav>
-      <div class="menu">
-        <ul class="nav-list">
-            <li class="nav-item"><a href="#" class="nav-link ">所有酒單</a></li>
-            <li class="nav-item"><a href="#" class="nav-link ">門市資訊</a></li>
-            <li class="nav-item"><a href="#" class="nav-link active">首頁</a></li>
-          <li class="nav-item">
-              <a href="#" class="nav-link toggle-dropdown">活動與消息
-                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
-                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
-                  </svg>
-              </a>
-              <ul class="dropdown">
-                  <li><a href="#">近期活動</a></li>
-                  <li><a href="#">精彩回顧</a></li>
-              </ul>
-          </li>
-          <li class="nav-item">
-              <a href="#" class="nav-link toggle-dropdown">聯繫我們
-                  <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
-                      <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
-                  </svg>
-              </a>
-              <ul class="dropdown">
-                  <li><a href="#">諮詢服務</a></li>
-                  <li><a href="#">加入我們</a></li>
-                  <li><a href="#">TESTING ROOM</a></li>
-              </ul>
-          </li>
-          <li class="nav-item"><a href="#" class="nav-link ">品牌理念</a></li>
-        </ul>
-      </div>    
+    <nav class="navbar">
+      <div class="header-innder">
+        <div class="brand">
+            <a href="index.html" class="logo"><img src="image/logo.png" alt=""></a>
+        </div>
+        <div class="nav-menu">
+          <ul class="nav-list">
+            <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
+              <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
+              <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
+            <li class="nav-item">
+                <a href="#" class="nav-link toggle-dropdown">活動與消息
+                    <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                        <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <ul class="dropdown">
+                    <li><a href="lastly-news.html">近期活動</a></li>
+                    <li><a href="best-moments.html">精彩回顧</a></li>
+                </ul>
+            </li>
+            <li class="nav-item">
+                <a href="#" class="nav-link toggle-dropdown">聯繫我們
+                    <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                        <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <ul class="dropdown">
+                    <li><a href="services.html">諮詢服務</a></li>
+                    <li><a href="join.html">加入我們</a></li>
+                    <li><a href="testroom.html">TESTING ROOM</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
+          </ul>
+        </div> 
+        <div class="nav-toggle">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+      </div>
     </div>
-  </header>  
+  </header>
+  <div class="menu">
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
+        <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
+        <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
+      <li class="nav-item">
+          <a href="#" class="nav-link toggle-dropdown">活動與消息
+              <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                  <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+              </svg>
+          </a>
+          <ul class="dropdown">
+              <li><a href="lastly-news.html">近期活動</a></li>
+              <li><a href="best-moments.html">精彩回顧</a></li>
+          </ul>
+      </li>
+      <li class="nav-item">
+          <a href="#" class="nav-link toggle-dropdown">聯繫我們
+              <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                  <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+              </svg>
+          </a>
+          <ul class="dropdown">
+              <li><a href="services.html">諮詢服務</a></li>
+              <li><a href="join.html">加入我們</a></li>
+              <li><a href="testroom.html">TESTING ROOM</a></li>
+          </ul>
+      </li>
+      <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
+    </ul>
+  </div>     
 
   <main class="wrapper hero">
     <div class="container">
@@ -85,7 +120,7 @@
       <div class="cards">
         <div class="img-body">
             <div class="pic">
-                <img src="./image/map01.png" alt="">
+                <img src="image/map01.png" alt="">
                 <a href="#">詳細地圖</a>
             </div>
         </div>
@@ -104,7 +139,7 @@
       <div class="cards">
         <div class="img-body">
             <div class="pic">
-                <img src="./image/map02.png" alt="">
+                <img src="image/map02.png" alt="">
                 <a href="#">詳細地圖</a>
             </div>
         </div>
@@ -123,7 +158,7 @@
       <div class="cards">
         <div class="img-body">
           <div class="pic">
-            <img src="./image/map03.png" alt="">
+            <img src="image/map03.png" alt="">
             <a href="#">詳細地圖</a>
           </div>  
         </div>        
@@ -142,7 +177,7 @@
       <div class="cards">
         <div class="img-body">
           <div class="pic">
-              <img src="./image/map04.png" alt="">
+              <img src="image/map04.png" alt="">
               <a href="#">詳細地圖</a>
           </div>
         </div>
@@ -166,11 +201,11 @@
       <a href="">聯繫我們</a>
       <a href="">諮詢服務</a>
     </div>
-    <div class="pic"><img src="/image/logo.png" alt="draft land"></div>    
+    <div class="pic"><img src="image/logo.png" alt="draft land"></div>    
     <h1 class="slogan">To be free, to drink well.</h1>
     <div class="media-bg">
       <div class="media">
-        <img src="/image/instagram.png" alt="instagram"><img src="/image/facebook.png" alt="facebook">
+        <img src="image/instagram.png" alt="instagram"><img src="image/facebook.png" alt="facebook">
       </div>
     </div>
     <p>Copyright©2017 DRAFT LNAD CO., LTD., All right reserved</p>
@@ -179,7 +214,7 @@
 
   <!-- swipers.js -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script type="text/javascript" src="./js/slider.js"></script>
+  <script type="text/javascript" src="js/slider.js"></script>
 
 </body>
 </html>

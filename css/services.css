@@ -16,8 +16,14 @@
 
 .swiper {
   position: relative;
+  margin-top: 2rem;
 }
-
+@media screen and (min-width: 767px){
+  .services p{
+  font-size: var(--fs-md);
+  text-align: center;
+}
+}
 .swiper-slide {
   display: flex;
   flex-direction: column;
@@ -46,4 +52,7 @@
   .swiper-slide .text{
     padding: 16px
   }
+}
+.reservation .btn{
+  padding: 1rem
 }

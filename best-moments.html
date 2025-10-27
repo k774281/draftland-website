@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch.png" />
+  <link rel="icon" type="image/png+xml" sizes="32x32" href="image/favicon.png" />
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+
   <title>精采回顧</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,35 +22,26 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 </head>
 <body>
-    <header class="header">
+  <header class="header">
+    <nav class="navbar">
       <div class="header-innder">
-        <nav class="navbar">
-            <div class="brand">
-                <a href="#" class="logo"><img src="./image/logo.png" alt=""></a>
-            </div>
-    
-            <div class="nav-toggle">
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-        </nav>
-        <div class="menu">
+        <div class="brand">
+            <a href="index.html" class="logo"><img src="image/logo.png" alt=""></a>
+        </div>
+        <div class="nav-menu">
           <ul class="nav-list">
-            <li class="nav-item"><a href="#" class="nav-link">首頁</a></li>
-              <li class="nav-item"><a href="#" class="nav-link ">所有酒單</a></li>
-              <li class="nav-item"><a href="#" class="nav-link ">門市資訊</a></li>
+            <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
+              <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
+              <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
             <li class="nav-item">
-                <a href="#" class="nav-link toggle-dropdown active">活動與消息
+                <a href="#" class="nav-link toggle-dropdown">活動與消息
                     <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
                         <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
                     </svg>
                 </a>
                 <ul class="dropdown">
-                    <li><a href="#">近期活動</a></li>
-                    <li><a href="#">精彩回顧</a></li>
+                    <li><a href="lastly-news.html">近期活動</a></li>
+                    <li><a href="best-moments.html">精彩回顧</a></li>
                 </ul>
             </li>
             <li class="nav-item">
@@ -55,16 +51,55 @@
                     </svg>
                 </a>
                 <ul class="dropdown">
-                    <li><a href="#">諮詢服務</a></li>
-                    <li><a href="#">加入我們</a></li>
-                    <li><a href="#">TESTING ROOM</a></li>
+                    <li><a href="services.html">諮詢服務</a></li>
+                    <li><a href="join.html">加入我們</a></li>
+                    <li><a href="testroom.html">TESTING ROOM</a></li>
                 </ul>
             </li>
-            <li class="nav-item"><a href="#" class="nav-link ">品牌理念</a></li>
+            <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
           </ul>
-        </div>    
+        </div> 
+        <div class="nav-toggle">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
       </div>
-    </header>
+    </div>
+  </header>
+  <div class="menu">
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link active">首頁</a></li>
+        <li class="nav-item"><a href="series.html" class="nav-link ">所有酒單</a></li>
+        <li class="nav-item"><a href="store.html" class="nav-link ">門市資訊</a></li>
+      <li class="nav-item">
+          <a href="#" class="nav-link toggle-dropdown">活動與消息
+              <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                  <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+              </svg>
+          </a>
+          <ul class="dropdown">
+              <li><a href="lastly-news.html">近期活動</a></li>
+              <li><a href="best-moments.html">精彩回顧</a></li>
+          </ul>
+      </li>
+      <li class="nav-item">
+          <a href="#" class="nav-link toggle-dropdown">聯繫我們
+              <svg class="icon chevron-icon" viewBox="0 0 24 24" width="14" height="14">
+                  <path d="M7 10l5 5 5-5z" fill="currentColor"></path>
+              </svg>
+          </a>
+          <ul class="dropdown">
+              <li><a href="services.html">諮詢服務</a></li>
+              <li><a href="join.html">加入我們</a></li>
+              <li><a href="testroom.html">TESTING ROOM</a></li>
+          </ul>
+      </li>
+      <li class="nav-item"><a href="about-us.html" class="nav-link ">品牌理念</a></li>
+    </ul>
+  </div> 
 
     <main class="wrapper hero">
       <div class="container">
